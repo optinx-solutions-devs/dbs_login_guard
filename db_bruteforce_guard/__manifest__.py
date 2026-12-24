@@ -16,7 +16,7 @@
     """,
     "author": "Optin Solutions",
     "support": "optinassist@gmail.com",
-    "price": 9.9,
+    #"price": 9.9,
     "currency": "USD",
     "license": "LGPL-3",
     "depends": ["base", "mail", "web"],
